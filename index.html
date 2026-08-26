@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RSA Encryption/Decryption</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 RSA Encryption & Decryption</h1>
+
+        <div class="section card">
+            <h2>🎯 Key Generation</h2>
+            <label>Prime Bits:</label>
+            <input type="number" id="bits" placeholder="e.g. 8, 15">
+            <button onclick="generateKeys()">Generate Keys</button>
+            <div id="keys" class="output-box"></div>
+        </div>
+
+        <div class="section card">
+            <h2>📝 Encrypt Text</h2>
+            <input type="text" id="plaintext" placeholder="Enter text to encrypt">
+            <button onclick="encryptText()">Encrypt</button>
+            <div id="ciphertext" class="output-box"></div>
+        </div>
+
+        <div class="section card">
+            <h2>🔓 Decrypt Text</h2>
+            <input type="text" id="cipherInput" placeholder="Enter ciphertext (comma separated)">
+            <input type="number" id="dInput" placeholder="Enter private key d">
+            <input type="number" id="nInput" placeholder="Enter modulus n">
+            <button onclick="decryptText()">Decrypt</button>
+            <div id="decrypted" class="output-box"></div>
+        </div>
+    </div>
+
+    <script src="rsa.js"></script>
+</body>
+</html>
